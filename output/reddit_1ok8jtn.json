@@ -1,0 +1,671 @@
+{
+  "post_id": "reddit_1ok8jtn",
+  "source": {
+    "platform": "reddit",
+    "post_url": "https://www.reddit.com/r/finedining/comments/1ok8jtn/eleven_madison_park",
+    "sub_platform": "r/finedining"
+  },
+  "post_metadata": {
+    "author_name": "Safe_Masterpiece_873",
+    "author_id": "t2_vj90yvcw",
+    "post_title": "eleven madison park",
+    "post_text": "Finally tried emp this Sunday (10/26/25) for lunch after 7 years of being in the city (couldn’t afford it as a student the first four years; and then they went vegan in the last three). It was painfully average at best with the only saving grace being the land caviar, lavender honey duck’s return, and the granola. Duck is definitely worth the hype so if you want to try order it a la carte at the bar. Land caviar is an exciting and special dish. Each ingredient separately feels weird but together, combines so well. Other than that everything was so salty especially the soba and all the “pickled” veggies on the plate. \n\nEven the service was lacking to my surprise. Three different servers asked me where I was from, one staff member totally judged me for saying how I loved caviar (in the context that the land caviar dish is almost as good), and they made us wait more than 20 minutes for a coffee because their machine broke down TWICE. Just expected more from an iconic new york institution. But this just proves my theory that two stars are so much better. Would pass on this and go elsewhere.",
+    "language": "en",
+    "created_at": "2025-10-30T19:03:13Z",
+    "engagement": {
+      "upvotes": 297,
+      "downvotes": 0,
+      "comments_count": 64,
+      "shares": null
+    }
+  },
+  "media": {
+    "image_urls": [],
+    "video_urls": []
+  },
+  "location_data": {
+    "location_text": null,
+    "geo_tag": null
+  },
+  "hashtags": [],
+  "mentioned_entities_raw": {
+    "dish_names": [
+      "emp this Sunday",
+      "caviar"
+    ],
+    "restaurant_names": [],
+    "location_mentions": []
+  },
+  "comments": [
+    {
+      "comment_id": "nm9yeuw",
+      "comment_author": "l3rker4000",
+      "comment_text": "I've been to EMP a number of times. My most recent visit was before they announced the reintroduction of meat, so it was still the full plant-based menu. FWIW, I love vegan/vegetarian food, and I don't share the same outright skepticism/cynicism/disdain that r/finedining seems to hold toward EMP. Nonetheless, the meal was so disappointingly boring. The food was nice looking but lacked interest or complexity. I agree that the potato dish was the best, but it still tasted like every other iteration of caviar + potato + cream at any other restaurant (albeit vegan, which I guess is an achievement).  \n\nAll of this confounds me because EMP has \\*so many\\* resources compared to other restaurants, yet they cannot deliver. Tasting each dish, I kept thinking to myself \"who is approving this? didn't they find this boring/unremarkable? are the chefs/cooks able to give honest feedback?\"  My theory is that their food is so intensely process-driven that the chefs think the food is complex; however, only the \\*process\\* is complex; the resulting \\*flavor\\* is not.",
+      "created_at": "2025-10-30T22:49:37Z",
+      "engagement": {
+        "upvotes": 85,
+        "replies_count": 4
+      }
+    },
+    {
+      "comment_id": "nmb9esp",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "i love your comment on how the process is complex but the flavor is not. Exactly what i felt. Maybe it’s because i’m an inexperienced “chef” and just a regular diner so I value taste over process. Perhaps someone who’s educated in this field can value the many steps it takes to create the dish but to me, it’s a pass.",
+      "created_at": "2025-10-31T03:30:49Z",
+      "engagement": {
+        "upvotes": 15,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmbm9wx",
+      "comment_author": "abstractraj",
+      "comment_text": "I went before they even went veggie. And several of my items were inedible. Sunflower (bitter), lobster (tough as nails) are the ones I remember the best. The meal went so ridiculously long we didn’t even bother with the kitchen tour",
+      "created_at": "2025-10-31T05:14:32Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmmuhow",
+      "comment_author": "Stunning-Note",
+      "comment_text": "I recently read a book, “Interstellar Megachef,” in which the people live on a planet far from Earth.  Earth is considered a backwater lowly planet, and the new planet (I forget its name) is the best.  They eat, like, foam and stuff and it’s all about the process and the meaning rather than the taste.  What you said reminds me of that. \n\n(Main character enters a cooking show on New Planet and shocks everyone because she wants to use fire to cook.  Like…not a campfire.  Just heat.  It was a weird and fun book.)",
+      "created_at": "2025-11-02T01:47:29Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nme5kxx",
+      "comment_author": "PuttanescaRadiatore",
+      "comment_text": ">My theory is that their food is so intensely process-driven that the chefs think the food is complex\n\nThis is exactly what I think, too. Someone back there is grinding on the prep. and I'll bet it's process- and time-intensive.\n\nBut it doesn't taste like anything I'm excited to eat again. I'm waiting until they get reviews going the other way to start going again.",
+      "created_at": "2025-10-31T16:13:41Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm8tvep",
+      "comment_author": "Fragdict",
+      "comment_text": "EMP’s food has been oversalted for a good while. Unacceptable at this level.",
+      "created_at": "2025-10-30T19:21:06Z",
+      "engagement": {
+        "upvotes": 34,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nm8uzzc",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "LOL not me thinking it was a recession indicator. Good to know we weren’t the only ones thinking that. Totally unacceptable.",
+      "created_at": "2025-10-30T19:26:34Z",
+      "engagement": {
+        "upvotes": 13,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmay9g7",
+      "comment_author": "SleepyHobo",
+      "comment_text": "Don’t go to Rezdora either. They do the same thing. It was actually so salted I had to send nearly everything back. The server was awful and couldn’t give a shit that their chef made the food inedible.",
+      "created_at": "2025-10-31T02:18:42Z",
+      "engagement": {
+        "upvotes": 4,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm90rau",
+      "comment_author": "sacrunner916",
+      "comment_text": "What a bummer. EMP was my favorite restaurant from 2012-2015. It was truly a spectacular dining experience.",
+      "created_at": "2025-10-30T19:54:37Z",
+      "engagement": {
+        "upvotes": 23,
+        "replies_count": 3
+      }
+    },
+    {
+      "comment_id": "nm91uhr",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "Wish i got to experience the glory days of emp. Now it just feels too corporate and cold.",
+      "created_at": "2025-10-30T19:59:53Z",
+      "engagement": {
+        "upvotes": 14,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmaeqdc",
+      "comment_author": "donghit",
+      "comment_text": "You mean in the Will Guidera years?",
+      "created_at": "2025-10-31T00:22:45Z",
+      "engagement": {
+        "upvotes": 9,
+        "replies_count": 2
+      }
+    },
+    {
+      "comment_id": "nmgnxav",
+      "comment_author": "Anfini",
+      "comment_text": "Their split was the weirdest thing in the culinary world as they were literally at the top of the mountain together.",
+      "created_at": "2025-11-01T00:39:48Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmgorto",
+      "comment_author": "wintxrsoldixr",
+      "comment_text": "What was the tea behind it?",
+      "created_at": "2025-11-01T00:45:30Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmaqvtb",
+      "comment_author": "sacrunner916",
+      "comment_text": "Yep.",
+      "created_at": "2025-10-31T01:34:24Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm9daua",
+      "comment_author": "Different-Run7276",
+      "comment_text": "Grid menu was the peak imo",
+      "created_at": "2025-10-30T20:55:24Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm91jsc",
+      "comment_author": "TheIsotope",
+      "comment_text": "I feel like fine dining institutions like EMP kind of lose their edge after a bit and the business just becomes about how many ten grand bottles of wine they can sell to filthy rich people.",
+      "created_at": "2025-10-30T19:58:26Z",
+      "engagement": {
+        "upvotes": 21,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nm9suce",
+      "comment_author": "tdrr12",
+      "comment_text": "Perhaps in the US, but I have never had a bad meal at the traditional temples of gastronomy in Europe (Schwarzwaldstube, Sonnora, Da Vittoria, Dal Pescatore, Troisgros, Bras...), and they have been around for much longer than EMP.",
+      "created_at": "2025-10-30T22:17:38Z",
+      "engagement": {
+        "upvotes": 9,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmaiifi",
+      "comment_author": "ftlapple",
+      "comment_text": "There are plenty of examples in Europe of the same phenomenon: Comme Chez Soi, the Waterside Inn, Piazza Duomo and Gordon Ramsay (London) all had three Michelin stars when I visited, and they are overall pretty disappointing. \n\nDon't get me wrong, many counterexamples too, but restaurants resting on their laurels is something that happens worldwide.",
+      "created_at": "2025-10-31T00:45:08Z",
+      "engagement": {
+        "upvotes": 8,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmb7lcl",
+      "comment_author": "Fantastic-Sector-581",
+      "comment_text": "Comme chez Soi had 3 stars a while ago no? I want maybe in 2011 or 2012 and then they were already down to 2 (now they only hold 1)\n\nWaterside Inn and Gordon Ramsey are good examples of places past their prime.",
+      "created_at": "2025-10-31T03:17:54Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 2
+      }
+    },
+    {
+      "comment_id": "nmd4hr9",
+      "comment_author": "ftlapple",
+      "comment_text": "Yeah, Comme Chez Soi lost its third star in 2006 I believe, I went shortly before.",
+      "created_at": "2025-10-31T13:05:01Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmcwqta",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "I doubt the Waterside Inn has got worse. It's probably better than when it won the stars; just diner expectations have changed",
+      "created_at": "2025-10-31T12:18:46Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmd520z",
+      "comment_author": "ftlapple",
+      "comment_text": "Although I totally agree with your point generally, I can't imagine that the Waterside Inn hasn't gotten worse unless I went on a complete off day. People often speak in hyperbole but I really didn't see the argument for them being more than a one-star based on my visit a decade ago. I think easily the worst three-star I've ever been to.",
+      "created_at": "2025-10-31T13:08:10Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmd8ad0",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "Back in the UK in the 70s and 80s it would have blown diners' minds. Food was not good at restaurants in the UK then. People expect more now. I stand by that i bet it's better now than it used to be",
+      "created_at": "2025-10-31T13:26:08Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmd9mez",
+      "comment_author": "ftlapple",
+      "comment_text": "I could imagine that. I remember food in London in the 90s. My word the dining scene was shocking. Can't think of a city that has rapidly improved its dining scene the way London did. I assume the same is true for the UK in general.",
+      "created_at": "2025-10-31T13:33:31Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nme8r2t",
+      "comment_author": "Fantastic-Sector-581",
+      "comment_text": "Yeah foodwise the late nineties in London were dire indeed. Now I find the casual dining scene really vibrant, but for real fine dining I still would not travel to London.",
+      "created_at": "2025-10-31T16:29:25Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmenale",
+      "comment_author": "ftlapple",
+      "comment_text": "I've had some truly excellent meals in London - the Ledbury, Alain Ducasse and Ikoyi come to mind. Also some real misses, though, I definitely agree it would not be my first travel destination for food.",
+      "created_at": "2025-10-31T17:41:12Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm99bkf",
+      "comment_author": "No-Valuable2515",
+      "comment_text": "I’ve been there twice. The first time was a few months before their renovation, when their menu featured their “best” dishes since opening. Interestingly, their signature duck wasn’t included on that menu, but to my surprise, they replaced one of the dishes with the duck just for me. The service that time was impeccable, and the food truly felt worthy of three Michelin stars.\n\nThe second time I went was right after the renovation. The service was still top-notch, but I found the food a bit underwhelming. It was overly salty, and the portions were noticeably smaller. Even the duck was much better during my first visit, and this time the portion was only half the size. It feels like the restaurant has been going downhill ever since the renovation.",
+      "created_at": "2025-10-30T20:36:07Z",
+      "engagement": {
+        "upvotes": 14,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm8z9wy",
+      "comment_author": "pineconejerk",
+      "comment_text": "How much was it? I’ve always wanted to go but idk lately.",
+      "created_at": "2025-10-30T19:47:22Z",
+      "engagement": {
+        "upvotes": 7,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nm91nyt",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "$365 before tip",
+      "created_at": "2025-10-30T19:59:00Z",
+      "engagement": {
+        "upvotes": 12,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmauv6m",
+      "comment_author": "Firm_Interaction_816",
+      "comment_text": "'But this just proves my theory that two stars are so much better.'\n\n\nNo, it just proves EMP is a has-been and not worth the price. I am very surprised that even the service was lacking as I'd heard many say it was some of the best they'd had and the most memorable part of the experience.",
+      "created_at": "2025-10-31T01:58:11Z",
+      "engagement": {
+        "upvotes": 5,
+        "replies_count": 2
+      }
+    },
+    {
+      "comment_id": "nmcwzym",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "Yes I thinking this. This whole theory that 2 is better than 3 is silly. As if no one has been disappointed at a 2 star restaurant",
+      "created_at": "2025-10-31T12:20:24Z",
+      "engagement": {
+        "upvotes": 4,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmdafia",
+      "comment_author": "PierreVonSnooglehoff",
+      "comment_text": "To me it is plausible that 2-stars often try harder and are more interesting because they are still climbing the mountain, while 3-stars have already gotten there and are relaxing a bit. It won't hold true every time, but at this point in my life I'd probably rather go to an up-and-coming 2-star than an old 3-star like Le Bernardin or the French Laundry again.",
+      "created_at": "2025-10-31T13:38:00Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 2
+      }
+    },
+    {
+      "comment_id": "nmdegzk",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "What about an old 2 star, then? There are loads of restaurants that have held only 2 for years. Basically you are just saying new restaurants are better",
+      "created_at": "2025-10-31T13:59:14Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmdo53h",
+      "comment_author": "PierreVonSnooglehoff",
+      "comment_text": "No, I'm saying that once a restaurant gets its third star, some of them get conservative and stop innovating. A 2-star has something else to strive for, no matter how long it has been open. A 3-star has nowhere higher to go, and just wants to avoid the humiliation of losing its third star.",
+      "created_at": "2025-10-31T14:48:42Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nme63dl",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "I think 3 stars prioritise consistency indeed, but that only manifests in rarely changing the menu. It's boring rather than complacent. What is innovation anyway in this context? Is innovation delicious?",
+      "created_at": "2025-10-31T16:16:12Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmffqf8",
+      "comment_author": "PierreVonSnooglehoff",
+      "comment_text": "Best wishes.",
+      "created_at": "2025-10-31T20:08:29Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmdr0bq",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "This!!! i think this is what i was trying to convey. The fact that two stars still have something greater to reach for often makes them more innovative and try a bit harder. Very true that it doesn’t hold every time but in my experience, more three stars have disappointed me (per se as my number one example lol) than two stars. It could also be the level of expectation i come with as well tho.",
+      "created_at": "2025-10-31T15:03:03Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmb2irk",
+      "comment_author": "jshamwow",
+      "comment_text": "I think much of EMP's reputation for service comes from the old owner, who's been gone for years. I've been there many times and it's always just standard service for a restaurant at that level (that is, good but no better than Per Se or Le Bernardin)",
+      "created_at": "2025-10-31T02:44:39Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmalwx9",
+      "comment_author": "[deleted]",
+      "comment_text": "[deleted]",
+      "created_at": "2025-10-31T01:04:50Z",
+      "engagement": {
+        "upvotes": 4,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmcxax8",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "You agree it was too salty?",
+      "created_at": "2025-10-31T12:22:17Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmaoxcx",
+      "comment_author": "_ajli",
+      "comment_text": "The potato was great. I thought the duck was ok, and not really that much better than the one at Boka in Chicago. I really didn’t like how sour the leek was or the soba",
+      "created_at": "2025-10-31T01:22:38Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmb1wta",
+      "comment_author": "jshamwow",
+      "comment_text": "I love EMP (like, a lot, actually) but I think I'll skip this season's menu (assuming this is the fall menu). Already had the leeks last year and the potato/caviar has been on the menu since last spring. It's delicious but I don't need it a third time. The soba looks pretty similar to the soba I had last time too.\n\nIt's a pity. There's so many glorious autumn vegetables; I wish they'd embrace them more.",
+      "created_at": "2025-10-31T02:40:52Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmd0u9u",
+      "comment_author": "Visual_Winter7942",
+      "comment_text": "It is funny how there is not a linear correlation, in my experience, between # of stars and quality of meal.  In the last few years I have eaten at GK and Per Se in NYC and Oriole and Carino in Chicago.  Carino has the least number of stars and was, by far, the most memorable meal.  Per Se had the best service, but not the best food (I was not that impressed with the fois supplement or the lamb (chewy)), though the O&P was yummy.  GK was the least memorable.  If I had to rank it would be \n\nCarino > Oriole > Per Se > GK, or \\* > \\*\\* > \\*\\*\\* > \\*\\*.",
+      "created_at": "2025-10-31T12:44:08Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmhf9c2",
+      "comment_author": "boysenberries",
+      "comment_text": "I hate this stupid restaurant and I’ve been 3 times",
+      "created_at": "2025-11-01T03:54:27Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmno6ba",
+      "comment_author": "is_mr_clean_there",
+      "comment_text": "This is a very cathartic read.\n\nMy wife and I have similar stories to yours -- been in the city for a while but couldnt afford the meal but wanted to go. Finally had a chance too after they brought meat back to their menu.\n\n  \nDamn what a mediocre experience. For the first course with the onion bread my wife found a hair in hers. They replaced it quickly but thats kind of it. Not what I was expecting from a restaurant of this supposed caliber. \n\n  \nThe rest of the meal was fine with the duck and lobster as standouts for me but not worth the price whatsoever. Definitely agree with your take. Avoid",
+      "created_at": "2025-11-02T05:00:54Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmtoj10",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "your first sentence made my day. I love the validation (and hate the disappointment) that your experience was so similar. The HAIR is crazy and totally unacceptable.",
+      "created_at": "2025-11-03T03:47:24Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nn1pbsp",
+      "comment_author": "is_mr_clean_there",
+      "comment_text": "Yea, thanks! \n\nIt really felt like they were going through the motions of service. Everything was just so disjointed and lazy. Such a bummer",
+      "created_at": "2025-11-04T12:57:43Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmnr6j9",
+      "comment_author": "AccurateProgram3874",
+      "comment_text": "Interesting review bc the photos look amazing!",
+      "created_at": "2025-11-02T05:25:54Z",
+      "engagement": {
+        "upvotes": 2,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmb1ms9",
+      "comment_author": "mensgarb",
+      "comment_text": "I passed through the space on the way to Clemente Bar and thought it felt like a cafeteria. What did you think of the setting/ambiance?",
+      "created_at": "2025-10-31T02:39:07Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmtp178",
+      "comment_author": "Safe_Masterpiece_873",
+      "comment_text": "i think if the food was good i would have thought the ambience was modern, minimalist, and quite aesthetic. But because of the food, it rather felt corporate and very cold. Felt like a lobby of an office building or a conference space (which to be fair it kinda is).",
+      "created_at": "2025-11-03T03:50:49Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmb4z4d",
+      "comment_author": "OkChange9119",
+      "comment_text": "*Unrelated* but love your nail design!",
+      "created_at": "2025-10-31T03:00:16Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmbsula",
+      "comment_author": "Alchemist1330",
+      "comment_text": "They are finally serving meat again?",
+      "created_at": "2025-10-31T06:18:22Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmcxczn",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "Where you been?",
+      "created_at": "2025-10-31T12:22:39Z",
+      "engagement": {
+        "upvotes": -6,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmcxuws",
+      "comment_author": "Alchemist1330",
+      "comment_text": "So I did a google search to see if I had been out of the loop for years or something and it seems like this was just announced for the first time in August, which was two months ago. \n\nThus, you're just an asshole.",
+      "created_at": "2025-10-31T12:25:48Z",
+      "engagement": {
+        "upvotes": 7,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nmcyaxh",
+      "comment_author": "AndrewJM1989",
+      "comment_text": "Thanks",
+      "created_at": "2025-10-31T12:28:34Z",
+      "engagement": {
+        "upvotes": -6,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nmpxv9a",
+      "comment_author": "azgothedefiler24",
+      "comment_text": "Is that caviar tonburi ?",
+      "created_at": "2025-11-02T15:51:22Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nn31mi7",
+      "comment_author": "Southern-Chicken-186",
+      "comment_text": "I like the idea of EMP, both FOH and BOH are trying fo rthe sake of it. But the dishes are either lukewarm or salty or under seasoned. Service and experience usually outshines the kitchen at points. Its a bucket list spot for sure. Eat at the bar, or split your money and go to Lunch at Le bern, and dinner at Estela.",
+      "created_at": "2025-11-04T17:05:52Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nppwshi",
+      "comment_author": "Puzzleheaded-Rip-971",
+      "comment_text": "EMP made some big changes to the kitchen staff within the last year and it’s showing I suppose.",
+      "created_at": "2025-11-19T19:29:32Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "o85rpdv",
+      "comment_author": "Mike6635",
+      "comment_text": "Went here last week and was underwhelmed.  The majority of the dishes were so incredibly salty it took away from the actual dish.  The service was good but it was so loud (or they spoke too quietly) we could barely understand what they were saying when they tried to explain the dishes.  We gave up asking them to repeat themselves after the 3rd dish.\n\nThe desert was the only savings grace but I doubt I will be back - bucket list checked.  There are better vegetarian restaurants in NYC.\n\nThat being said, my wife loves the granola bags/containers they provide you at the end.  Does anyone know by chance where we can get similar glass containers / cloth bags? :)",
+      "created_at": "2026-03-02T02:09:39Z",
+      "engagement": {
+        "upvotes": 1,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm9nj4w",
+      "comment_author": "bizzybumblebee",
+      "comment_text": "soba noodles in fine dining??",
+      "created_at": "2025-10-30T21:47:38Z",
+      "engagement": {
+        "upvotes": -15,
+        "replies_count": 1
+      }
+    },
+    {
+      "comment_id": "nm9re4s",
+      "comment_author": "PassRevolutionary254",
+      "comment_text": "Don’t they serve them in starred kaiseki restaurants too?",
+      "created_at": "2025-10-30T22:09:09Z",
+      "engagement": {
+        "upvotes": 9,
+        "replies_count": 2
+      }
+    },
+    {
+      "comment_id": "nma1srx",
+      "comment_author": "Relative-Ratio-4991",
+      "comment_text": "Sometimes they do!",
+      "created_at": "2025-10-30T23:08:34Z",
+      "engagement": {
+        "upvotes": 3,
+        "replies_count": 0
+      }
+    },
+    {
+      "comment_id": "nm9tsje",
+      "comment_author": "bizzybumblebee",
+      "comment_text": "in japan? dont think so",
+      "created_at": "2025-10-30T22:23:12Z",
+      "engagement": {
+        "upvotes": -14,
+        "replies_count": 0
+      }
+    }
+  ]
+}

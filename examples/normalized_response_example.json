@@ -1,0 +1,38 @@
+{
+  "post_id": "reddit_abc123",
+  "source": {
+    "platform": "reddit",
+    "post_url": "https://www.reddit.com/r/example/comments/abc123/sample",
+    "sub_platform": "r/example"
+  },
+  "post_metadata": {
+    "author_name": "sample_user",
+    "author_id": "sample_user",
+    "post_title": "Sample title",
+    "post_text": "Sample text",
+    "language": "en",
+    "created_at": "2025-01-01T00:00:00Z",
+    "engagement": {
+      "upvotes": 10,
+      "downvotes": 0,
+      "comments_count": 2,
+      "shares": null
+    }
+  },
+  "media": {
+    "image_urls": [],
+    "video_urls": []
+  },
+  "location_data": {
+    "location_text": null,
+    "geo_tag": null
+  },
+  "hashtags": [],
+  "mentioned_entities_raw": {
+    "dish_names": [],
+    "restaurant_names": [],
+    "location_mentions": []
+  },
+  "comments": []
+}
+

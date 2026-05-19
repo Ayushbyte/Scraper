@@ -1,0 +1,47 @@
+version: "3.9"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/app/Dockerfile
+    container_name: ingestion_app
+    environment:
+      - VISION_SERVICE_URL=http://vision:9001
+      - FORMAT_JSON_PATH=/workspace/format.json
+      - INGEST_STORAGE_DIR=/workspace/runtime_storage
+    volumes:
+      - ./:/workspace
+    ports:
+      - "8000:8000"
+    depends_on:
+      - vision
+
+  vision:
+    build:
+      context: .
+      dockerfile: docker/vision/Dockerfile
+    container_name: ingestion_vision
+    environment:
+      - VISION_BACKEND=hf
+      - VISION_MODEL_PATH=ibm-granite/granite-vision-3.3-2b
+      - VISION_MOCK=true
+    volumes:
+      - ./:/workspace
+    ports:
+      - "9001:9001"
+
+  frontend:
+    image: node:20-alpine
+    container_name: ingestion_frontend
+    working_dir: /workspace/frontend
+    command: sh -c "npm install && npm run dev"
+    environment:
+      - NEXT_PUBLIC_API_BASE=http://localhost:8000
+    volumes:
+      - ./:/workspace
+    ports:
+      - "3000:3000"
+    depends_on:
+      - app
+

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+transformers>=4.49
+torch
+torchvision
+torchaudio
+huggingface_hub
+pillow
+opencv-python
+
+# Optional throughput backend (enable where environment supports it):
+# vllm==0.6.6
+

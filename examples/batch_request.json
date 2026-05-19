@@ -1,0 +1,18 @@
+{
+  "async_mode": true,
+  "items": [
+    {
+      "type": "link",
+      "value": "https://www.reddit.com/r/Seattle/comments/1pp55gr/best_things_youve_eaten_around_seattle_this_year/"
+    },
+    {
+      "type": "image",
+      "value": "https://example.com/menu.jpg"
+    },
+    {
+      "type": "video",
+      "value": "https://example.com/review.mp4"
+    }
+  ]
+}
+
